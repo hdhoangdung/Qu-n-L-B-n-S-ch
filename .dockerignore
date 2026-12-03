@@ -1,0 +1,9 @@
+.git
+.vercel
+graphify-out
+tests
+uploads/books/*
+!uploads/books/.gitkeep
+.env
+.env.*
+!.env.example

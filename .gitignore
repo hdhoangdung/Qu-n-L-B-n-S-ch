@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.vercel/
+vendor/
+graphify-out/cache/
+uploads/books/*
+!uploads/books/.gitkeep
+Thumbs.db
+Desktop.ini
